@@ -71,7 +71,7 @@ export default function Gallery() {
         whileInView={{ y: 0, opacity: 1 }}
         viewport={{ once: false, amount: 0.25 }}
         transition={{ duration: 2.2, ease: [0.25, 1, 0.5, 1] }}
-        className="absolute bottom-0 left-0 right-0 translate-y-[50px] pointer-events-none z-0"
+        className="absolute bottom-0 left-0 right-0 pointer-events-none z-0"
       >
         <img src={waveFooter} alt="" className="w-full object-cover" />
       </motion.div>

@@ -24,7 +24,7 @@ export default function Cover({ onOpen }: CoverProps) {
   }, []);
 
   return (
-    <div className="relative w-full md:max-w-md md:mx-auto md:shadow-2xl min-h-screen flex items-center justify-center bg-wedding-cream text-wedding-brown-dark overflow-hidden @container">
+    <div className="relative w-full md:max-w-md md:mx-auto md:shadow-2xl h-[100dvh] flex flex-col items-center justify-between bg-wedding-cream text-wedding-brown-dark overflow-hidden @container">
 
 
 
@@ -57,8 +57,8 @@ export default function Cover({ onOpen }: CoverProps) {
         </p>
       </motion.div>
 
-      {/* Main Text Content */}
-      <div className="text-center max-w-md z-10 flex flex-col items-center mt-20 px-4">
+      {/* Main Text Content — centered vertically, fills available space */}
+      <div className="text-center z-10 flex flex-col items-center justify-center flex-1 mt-16 mb-4 px-4">
 
         {/* Name: Rangga (Slide in/out) */}
         <motion.h1
