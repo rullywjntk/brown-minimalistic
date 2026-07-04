@@ -1,0 +1,18 @@
+{
+  "name": "Undangan Pernikahan Rangga & Annisa",
+  "short_name": "Undangan",
+  "description": "Digital Wedding Invitation - Rangga & Annisa",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5efe6",
+  "theme_color": "#4a3728",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
