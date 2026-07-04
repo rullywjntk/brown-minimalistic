@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  /* Custom Wedding Theme Palette */
+  --color-wedding-gold: #c5a059;
+  --color-wedding-gold-light: #dfba73;
+  --color-wedding-gold-dark: #a37f3d;
+
+  --color-wedding-brown-dark: #4a3728;
+  --color-wedding-brown-medium: #8c7361;
+  --color-wedding-brown-soft: #bfa38f;
+  --color-wedding-brown-light: #d9c3b0;
+
+  --color-wedding-cream: #faf8f5;
+  --color-wedding-cream-dark: #f2ede4;
+  --color-wedding-cream-soft: #faf6f0;
+
+  /* Custom Typography */
+  --font-serif: 'Cinzel', Georgia, Cambria, 'Times New Roman', Times, serif;
+  --font-cursive: 'Alex Brush', cursive;
+  --font-sans: 'Montserrat', system-ui, -apple-system, sans-serif;
+
+  /* Responsive Fluid Font Sizes using Container Query Width */
+  --font-size-xs: clamp(8.5px, 2.2cqw + 1px, 12px);
+  --font-size-sm: clamp(10px, 2.6cqw + 1px, 14px);
+  --font-size-base: clamp(12px, 3cqw + 1px, 16px);
+  --font-size-lg: clamp(14px, 3.5cqw + 1px, 18px);
+  --font-size-xl: clamp(16px, 4cqw + 1px, 20px);
+  --font-size-2xl: clamp(18px, 4.5cqw + 1px, 24px);
+  --font-size-3xl: clamp(22px, 5.5cqw + 1.5px, 30px);
+  --font-size-4xl: clamp(26px, 6.5cqw + 1.5px, 36px);
+  --font-size-5xl: clamp(34px, 8cqw + 2px, 48px);
+
+  /* Custom Animations */
+  --animate-fade-in-up: fade-in-up 1.2s ease-out forwards;
+  --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-float-slow: float-slow 8s ease-in-out infinite;
+  --animate-float-slow-reverse: float-slow-reverse 9s ease-in-out infinite;
+
+  @keyframes fade-in-up {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes float-slow {
+    0%, 100% {
+      transform: translate(0, 0) rotate(0deg);
+    }
+    50% {
+      transform: translate(6px, 8px) rotate(3deg);
+    }
+  }
+
+  @keyframes float-slow-reverse {
+    0%, 100% {
+      transform: translate(0, 0) rotate(0deg);
+    }
+    50% {
+      transform: translate(-8px, -6px) rotate(-3deg);
+    }
+  }
+}
+
+/* Base Body Styling for Wedding Vibe */
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-wedding-cream);
+  color: var(--color-wedding-brown-dark);
+}
